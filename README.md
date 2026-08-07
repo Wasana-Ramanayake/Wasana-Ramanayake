@@ -1,4 +1,4 @@
-# Hi there, I'm Hashini Ramanayaka 👋
+# Hi there, I'm Wasana Ramanayake 👋
 
 **Focused | Dedicated | Curious**
 
@@ -41,7 +41,7 @@
 
 ## 📫 How to Reach Me
 - 📧 Email: [hashiniwasana99@gmail.com](mailto:hashiniwasana99@gmail.com)
-- 🌐 LinkedIn: [Wasana Ramanayake](www.linkedin.com/in/hashini-ramanayaka-8b6970290)
+- 🌐 LinkedIn: [Wasana Ramanayake](www.linkedin.com/in/wasana-ramanayake-8b6970290)
 - 🌟 GitHub: [Wasana-Ramanayake](https://github.com/Wasana-Ramanayake)
 
 ---
