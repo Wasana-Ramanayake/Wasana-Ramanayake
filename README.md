@@ -1,4 +1,4 @@
-# Hi there, I'm Wasana Ramanayake 👋
+# Hi there, I'm Hashini Ramanayaka 👋
 
 **Focused | Dedicated | Curious**
 
