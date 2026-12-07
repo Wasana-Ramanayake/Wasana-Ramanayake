@@ -107,4 +107,4 @@ A digital traffic violation management system featuring mobile and web applicati
 
 ---
 
-> “Keep learning, keep growing, and build something amazing!”
+Always learning, building, and growing one project at a time. 🚀
